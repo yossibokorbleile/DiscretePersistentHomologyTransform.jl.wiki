@@ -1,5 +1,5 @@
 ### Discrete Persistent Homology Transform
-We will go through an example using a random [shape](github.com/yossibokor/DiscretePersistentHomologyTransform.jl/blob/master/Example/Example1.png) and 20 directions. You can download the CSV file from [here](github.com/yossibokor/DiscretePersistentHomologyTransform.jl/blob/master/Example/Example1.csv)
+We will go through an example using a random [shape](https://github.com/yossibokor/DiscretePersistentHomologyTransform.jl/blob/master/Example/Example1.png) and 20 directions. You can download the CSV file from [here](https://github.com/yossibokor/DiscretePersistentHomologyTransform.jl/blob/master/Example/Example1.csv)
 
 To begin, load the CSV file into an array in Julia 
 
